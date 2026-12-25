@@ -6,4 +6,6 @@ psycopg[binary]==3.2.3
 alembic==1.14.0
 redis==5.2.1
 celery==5.4.0
+# kombu 5.7 needs redis-py 6.1+, which stops the worker from starting.
+kombu==5.4.2
 httpx==0.28.1
